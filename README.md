@@ -322,7 +322,7 @@ macOS 13+ on Apple Silicon (`arm64`) and Intel (`x64`), and Linux x64 (glibc).
 ## License
 
 Proprietary — © Symoditi. All rights reserved. The binaries are provided for use with the
-Symoditi platform. See [LICENSE](LICENSE).
+Symoditi platform. See [LICENSE](https://github.com/Symoditi/cli/blob/main/LICENSE).
 
 ### HTTP request timeout
 
